@@ -1,15 +1,15 @@
 # Setup
-* Download&Setup
+* [[Download&Setup|Setup]]
 
 # Game registration
-* Studio
-* Game
+* [[Studio|STUDIO]]
+* [[Game|Game]]
 
 # Dashboard
 
-* Dashboard
-* KPIs
-* Dimensions
-* Charts
-* Filter
-* IAP List
+* [[Dashboard|Dashboard]]
+* [[KPIs|KPIs]]
+* [[Dimensions|Dimensions]]
+* [[Charts|Charts]]
+* [[Filter|Filter]]
+* [[IAP List|IAP List]]
