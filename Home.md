@@ -6,9 +6,12 @@
 
 Add ```gow.framework``` to ```Embedded Binaries``` XCODE section of your project. 
 
+![add_framework](https://github.com/amironicheva/testrepo/blob/master/images/add_framework.png).
+
 ### Step 2
 Add ```GWGameKey``` parameter to ```info.plist``` and specify your [game key](http://www.gameofwhales.com/#/documentation/game).
  
+![add_key](https://github.com/amironicheva/testrepo/blob/master/images/game_key.png).
 
 ## SWIFT
 
@@ -276,3 +279,4 @@ esac
 done
 ``` 
 
+![remove_arch](https://github.com/amironicheva/testrepo/blob/master/images/remove_arch.png).
