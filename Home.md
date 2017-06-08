@@ -105,6 +105,7 @@ func application(_ application: UIApplication,
                      GWManager.shared().receivedRemoteNotification(userInfo, with: application, fetchCompletionHandler: completionHandler);
                      
                      }
+```
 
 ### Step 9 (Only if notifications are shown inside your app by using the game's code)
 
