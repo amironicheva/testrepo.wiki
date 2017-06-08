@@ -6,12 +6,12 @@
 
 Add ```gow.framework``` to ```Embedded Binaries``` XCODE section of your project. 
 
-![add_framework](https://github.com/amironicheva/testrepo/blob/master/images/add_framework.png).
+![add_framework](https://github.com/amironicheva/testrepo/blob/master/images/add_framework.png)
 
 ### Step 2
 Add ```GWGameKey``` parameter to ```info.plist``` and specify your [game key](http://www.gameofwhales.com/#/documentation/game).
  
-![add_key](https://github.com/amironicheva/testrepo/blob/master/images/game_key.png).
+![add_key](https://github.com/amironicheva/testrepo/blob/master/images/game_key.png)
 
 ## SWIFT
 
@@ -32,7 +32,7 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 
 ### Step 4
 
-If you want to use [special offers](http://www.gameofwhales.com/#/documentation/so), you need to release some methods of ```GWManagerDelegate``` protocol and call ```GWManager.shared().add``` method.
+If you want to use [special offers](http://www.gameofwhales.com/#/documentation/so), you need to implement some methods of ```GWManagerDelegate``` protocol and call ```GWManager.shared().add``` method.
 
 ```swift
 class ViewController: UIViewController, GWManagerDelegate
@@ -106,7 +106,7 @@ func application(_ application: UIApplication,
                      
                      }
 
-### Step 10 (Only if notifications are shown inside your app by using the game's code)
+### Step 9 (Only if notifications are shown inside your app by using the game's code)
 
 In order to send the information to _Game of Whales_ regarding a player's reaction on a notification (to increase push campaign's _Reacted_ field) of an already started app call the following method:
 
@@ -143,7 +143,7 @@ Call a method ```launchWithOptions``` when you launch your app.
 
 ### Step 4
 
-If you want to use [special offers](http://www.gameofwhales.com/#/documentation/so), you need to release some methods of ```GWManagerDelegate``` protocol and call ```addDelegate``` method.
+If you want to use [special offers](http://www.gameofwhales.com/#/documentation/so), you need to implement some methods of ```GWManagerDelegate``` protocol and call ```addDelegate``` method.
 
 ```objective-c
 @interface ViewController : UIViewController<GWManagerDelegate>
@@ -218,7 +218,7 @@ To get information about a player's reaction on notifications add the following 
    }
  ```
 
-### Step 10 (Only if notifications are shown inside your app by using the game's code)
+### Step 9 (Only if notifications are shown inside your app by using the game's code)
 In order to send the information to *Game of Whales* regarding a player's reaction on a notification (to increase push campaign's Reacted field) of an already started app call the following method:
 
 ```objective-c
@@ -279,4 +279,4 @@ esac
 done
 ``` 
 
-![remove_arch](https://github.com/amironicheva/testrepo/blob/master/images/remove_arch.png).
+![remove_arch](https://github.com/amironicheva/testrepo/blob/master/images/remove_arch.png)
