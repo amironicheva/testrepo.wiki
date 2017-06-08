@@ -237,7 +237,7 @@ You can get _pushID_ like this:
 ```
 
 # FAQ
-### How to exclude _i386, _x86_64 from your project?
+### How to exclude _i386_, _x86_64_ from your project?
 
 In order to exclude _i386_, _x86_64_ from your project when you are building project in *AppStore*, add the following script:
 
